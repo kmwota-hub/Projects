@@ -1,0 +1,10 @@
+CLIENT SETUP CHECKLIST
+
+[ ] Confirm business WhatsApp number
+[ ] Confirm physical shop address and opening hours
+[ ] Replace sample catalogue and prices
+[ ] Replace illustrative images with real approved stock photos
+[ ] Confirm delivery areas and delivery fees
+[ ] Confirm returns/exchange policy
+[ ] Test WhatsApp ordering on a phone
+[ ] Connect client domain and hosting

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff8f6" />
+    <meta
+      name="description"
+      content="Discover beauty favourites, cosmetics and skincare at Najua Bree Beauty And Cosmetics."
+    />
+    <title>Najua Bree Beauty And Cosmetics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      A little beauty, a lot of confidence <span>✦</span> Welcome to Najua Bree
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">NB</span
+        ><span><b>NAJUA BREE</b><small>BEAUTY & COSMETICS</small></span></a
+      >
+      <nav class="desktop-nav">
+        <a href="#home">Home</a><a href="#shop">Shop</a
+        ><a href="#about">Our story</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="icon-button search-toggle"
+          aria-label="Focus search"
+          onclick="document.querySelector('#search').focus()"
+        >
+          ⌕</button
+        ><button class="cart-button" id="open-cart">
+          Bag <span id="cart-count">0</span></button
+        ><button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR BEAUTY, YOUR WAY</p>
+          <h1>Feel beautiful.<br /><em>Be unforgettable.</em></h1>
+          <p class="hero-text">
+            Discover beauty essentials that make every day feel a little more
+            special. Find your next favourite at Najua Bree.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#shop"
+              >Explore the collection <span>↗</span></a
+            ><a class="text-link" href="#about">Get to know us</a>
+          </div>
+          <div class="hero-note">
+            <span class="stars">★★★★★</span
+            ><span>Beauty finds for your everyday glow</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="assets/beauty-collection.jpg"
+            alt="A curated collection of makeup, skincare and beauty products"
+          />
+          <div class="floating-note">
+            <span>✧</span>
+            <div><b>Your beauty edit</b><small>Made for your glow</small></div>
+          </div>
+        </div>
+      </section>
+      <section class="benefits">
+        <div>
+          <span>✧</span>
+          <p><b>Beauty essentials</b><small>Everyday favourites</small></p>
+        </div>
+        <div>
+          <span>♡</span>
+          <p><b>Curated with care</b><small>Find your next favourite</small></p>
+        </div>
+        <div>
+          <span>➤</span>
+          <p>
+            <b>Easy ordering</b><small>Order conveniently on WhatsApp</small>
+          </p>
+        </div>
+      </section>
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE BEAUTY EDIT</p>
+            <h2>Find your <em>favourite.</em></h2>
+            <p class="muted">A little something for every beauty mood.</p>
+          </div>
+          <div class="search-wrap">
+            <span>⌕</span
+            ><input
+              id="search"
+              type="search"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+          </div>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filters" id="filters">
+            <button class="filter active" data-category="All">
+              All products</button
+            ><button class="filter" data-category="Makeup">Makeup</button
+            ><button class="filter" data-category="Skincare">Skincare</button
+            ><button class="filter" data-category="Fragrance">Fragrance</button
+            ><button class="filter" data-category="Accessories">
+              Accessories
+            </button>
+          </div>
+          <label class="sort-label"
+            >Sort by
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select></label
+          >
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>
+          No products found. Try another search.
+        </p>
+        <p class="demo-note">
+          Demo catalogue: product names, images and prices are sample content.
+          Replace them with the shop's actual stock before launch.
+        </p>
+      </section>
+      <section class="quote-band">
+        <p class="eyebrow">A REMINDER FROM US</p>
+        <h2>
+          Beauty is not about changing who you are.<br /><em
+            >It's about celebrating it.</em
+          >
+        </h2>
+        <span>✦</span>
+      </section>
+      <section class="about-section" id="about">
+        <div class="about-image">
+          <img
+            src="assets/makeup-brushes.jpg"
+            alt="Makeup brushes arranged in a beauty collection"
+          />
+        </div>
+        <div>
+          <p class="eyebrow">HELLO, BEAUTIFUL</p>
+          <h2>Welcome to<br /><em>Najua Bree.</em></h2>
+          <p>
+            We're here for the little things that make you feel good. Explore
+            makeup, skincare, fragrance and beauty accessories in one lovely
+            place.
+          </p>
+          <p>
+            Have a question about a product? Send us a message and we'll be
+            happy to help.
+          </p>
+          <a class="text-link" href="#contact">Let's talk <span>↗</span></a>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Your next beauty find<br /><em>is just a message away.</em></h2>
+          <p>
+            Need help choosing? Want to place an order? We'd love to hear from
+            you.
+          </p>
+          <a class="button button-light" id="contact-whatsapp" href="#"
+            >Chat with us on WhatsApp ↗</a
+          >
+        </div>
+        <div class="contact-stamp">
+          NB<br /><small>BEAUTY<br />& COSMETICS</small>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">NB</span
+        ><span><b>NAJUA BREE</b><small>BEAUTY & COSMETICS</small></span></a
+      >
+      <p>
+        Beauty, with a little extra love.
+        <span>© <span id="year"></span> Najua Bree Beauty And Cosmetics</span>
+      </p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+    <div class="overlay" id="overlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-label="Shopping bag"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <div>
+          <p class="eyebrow">YOUR SELECTION</p>
+          <h3>Your bag <span id="drawer-count">(0)</span></h3>
+        </div>
+        <button class="close-cart" id="close-cart" aria-label="Close bag">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-line">
+          <span>Subtotal</span><b id="cart-total">KSh 0</b>
+        </div>
+        <p>Delivery fees, if any, can be confirmed on WhatsApp.</p>
+        <button class="button button-dark checkout" id="checkout">
+          Order on WhatsApp ↗
+        </button>
+      </div>
+    </aside>
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
