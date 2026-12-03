@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#073b9a">
+  <meta name="description" content="Shop phone accessories, home appliances, audio and electrical accessories at Neema Electronics, Juja.">
+  <title>Neema Electronics | Shop Smart. Live Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">Juja, Kenya <span>•</span> Shop smart. Live better. <span class="top-right">Friendly service · Convenient ordering</span></div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Neema Electronics home"><span class="brand-mark">N<span>✦</span></span><span class="brand-copy"><b>Neema</b><strong>ELECTRONICS</strong><small>Shop Smart. Live Better.</small></span></a>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <div class="head-actions"><button class="icon-action" id="accountBtn"><span>♙</span><small>Account</small></button><button class="icon-action" id="wishlistBtn"><span>♡</span><small>Wishlist</small></button><button class="cart-trigger" id="cartOpen"><span>🛒</span><small>Cart <b id="cartCount">0</b></small></button><button class="mobile-menu" id="mobileMenu">☰</button></div>
+  </header>
+  <nav class="nav" id="nav"><a href="#categories">☷ All Categories</a><a class="active" href="#">Home</a><a href="#shop">Shop</a><a href="#why">Why Neema</a><a href="#contact">Contact Us</a></nav>
+
+  <main>
+    <section class="hero-wrap">
+      <aside class="side-cats" id="categories">
+        <div class="side-title">SHOP BY CATEGORY</div>
+        <button data-category="Phone Accessories">▣ <span>Phone Accessories</span> ›</button>
+        <button data-category="Home Appliances">⌂ <span>Home Appliances</span> ›</button>
+        <button data-category="Audio Accessories">♫ <span>Audio Accessories</span> ›</button>
+        <button data-category="Electrical Accessories">ϟ <span>Electrical Accessories</span> ›</button>
+        <div class="side-note"><b>Need help choosing?</b><span>Talk to our team for product assistance.</span><a href="#contact">Get in touch →</a></div>
+      </aside>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">WELCOME TO NEEMA ELECTRONICS</span>
+          <h1>Power your<br><em>everyday.</em></h1>
+          <p>Smart essentials for your phone, home and sound.</p>
+          <div class="hero-points"><span>✓ Carefully selected essentials</span><span>✓ Friendly customer support</span><span>✓ Easy WhatsApp ordering</span></div>
+          <a class="yellow-btn" href="#shop">Explore products <b>→</b></a>
+        </div>
+        <div class="hero-art"><img src="assets/blender.webp" alt="" class="hero-product hero-blender"><img src="assets/wireless-headphones.webp" alt="" class="hero-product hero-headphones"><img src="assets/power-bank.webp" alt="" class="hero-product hero-power"><div class="hero-orbit"></div><div class="hero-sticker">SHOP SMART<br><b>LIVE BETTER.</b></div></div>
+        <div class="hero-dots"><i></i><i></i><i></i></div>
+      </section>
+    </section>
+
+    <section class="benefits" id="why">
+      <div><span>✦</span><p><b>Quality essentials</b><small>Products for daily life</small></p></div>
+      <div><span>🚚</span><p><b>Juja convenience</b><small>Ask about delivery options</small></p></div>
+      <div><span>♢</span><p><b>Easy ordering</b><small>Order directly on WhatsApp</small></p></div>
+      <div><span>☏</span><p><b>Helpful support</b><small>We're ready to assist</small></p></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><span class="eyebrow blue">OUR COLLECTION</span><h2>Popular products</h2><p>Useful tech and home essentials, all in one place.</p></div><a href="#shop" id="viewAll">View all products <b>→</b></a></div>
+      <div class="filters" id="filters"><button class="filter active" data-category="All">All products</button><button class="filter" data-category="Phone Accessories">Phone accessories</button><button class="filter" data-category="Home Appliances">Home appliances</button><button class="filter" data-category="Audio Accessories">Audio</button><button class="filter" data-category="Electrical Accessories">Electrical</button></div>
+      <div class="results-line"><span id="resultCount">Showing products</span><select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No products match your search. Try another product name.</div>
+    </section>
+
+    <section class="promo">
+      <div><span class="eyebrow">NEED A HAND?</span><h2>Not sure what you need?</h2><p>Tell us what you're looking for. We'll help you find a suitable option.</p><a href="#contact" class="yellow-btn">Talk to Neema <b>→</b></a></div>
+      <div class="promo-symbol">N<span>✦</span></div>
+    </section>
+    <section class="contact" id="contact"><div><span class="eyebrow blue">WE'RE HERE TO HELP</span><h2>Let's get you connected.</h2><p>Questions about availability, compatibility or delivery? Contact Neema Electronics.</p></div><a class="primary-btn" id="contactWhatsApp" href="#">Chat on WhatsApp ↗</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">N<span>✦</span></span><span class="brand-copy"><b>Neema</b><strong>ELECTRONICS</strong><small>Shop Smart. Live Better.</small></span></a><p>© <span id="year"></span> Neema Electronics. All rights reserved.</p><span>Juja, Kenya</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow blue">YOUR SELECTION</span><h2>Shopping cart</h2></div><button id="cartClose" class="close-btn">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">KSh 0</b></div><small>Delivery fee, if applicable, will be confirmed before dispatch.</small><button class="checkout-btn" id="checkoutBtn">Order via WhatsApp <span>→</span></button><button class="continue-btn" id="continueShopping">Continue shopping</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="config.js"></script><script src="script.js"></script>
+</body></html>
