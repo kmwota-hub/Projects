@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17134b" />
+  <meta name="description" content="Third Day Chapel Youth — connect, grow in faith, serve and do life together." />
+  <title>TDC Youth | Third Day Chapel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="TDC Youth home">
+        <span class="brand-mark">T</span>
+        <span><strong>TDC YOUTH</strong><small>THIRD DAY CHAPEL</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="icon-btn" id="notificationsBtn" aria-label="Notifications">♧<i
+            class="notification-dot"></i></button>
+        <button class="avatar avatar-small" id="profileTop" aria-label="Your profile">Y</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="home">
+        <div class="welcome">
+          <div>
+            <p class="eyebrow">FAITH. FRIENDSHIP. PURPOSE.</p>
+            <h1>Growing together.<br><span>Living for Christ.</span></h1>
+            <p class="welcome-copy">A place for the TDC youth family to connect, encourage one another and grow in
+              faith.</p>
+            <button class="primary-btn" data-goto="community">Join the conversation <span>→</span></button>
+          </div>
+          <div class="welcome-photo"><img src="assets/youth-1.jpg" alt="TDC youth worship team"
+              onerror="this.style.display='none'"><span>ONE FAMILY IN CHRIST</span></div>
+        </div>
+
+        <div class="verse-card">
+          <span class="verse-label">VERSE TO CARRY THIS WEEK</span>
+          <p>“Let no one despise your youth, but set the believers an example in speech, in conduct, in love, in faith,
+            in purity.”</p>
+          <strong>1 Timothy 4:12 (ESV)</strong>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHAT'S HAPPENING</p>
+            <h2>Stay connected</h2>
+          </div><button class="text-btn" data-goto="events">All events →</button>
+        </div>
+        <div class="event-feature">
+          <div class="event-date"><b> SUN </b><strong>WEEKLY</strong></div>
+          <div class="event-info"><span class="tag">YOUTH FELLOWSHIP</span>
+            <h3>Gather. Worship. Grow.</h3>
+            <p>Come as you are and be part of the family.</p>
+          </div>
+          <button class="round-arrow" data-goto="events" aria-label="View events">↗</button>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR PEOPLE</p>
+            <h2>Moments together</h2>
+          </div><button class="text-btn" data-goto="gallery">View gallery →</button>
+        </div>
+        <div class="photo-strip">
+          <img src="assets/youth-2.jpg" alt="Youth worship moment">
+          <img src="assets/youth-3.jpg" alt="Youth fellowship">
+          <img src="assets/youth-4.jpg" alt="TDC youth group">
+        </div>
+
+        <div class="quick-grid">
+          <button class="quick-card lavender" data-goto="community"><span>💬</span><b>Community</b><small>Share and
+              connect</small></button>
+          <button class="quick-card mint" data-goto="prayer"><span>🙏</span><b>Prayer wall</b><small>Pray for one
+              another</small></button>
+          <button class="quick-card peach" data-goto="events"><span>📅</span><b>Events</b><small>What's coming
+              up</small></button>
+          <button class="quick-card blue" data-goto="gallery"><span>📸</span><b>Memories</b><small>Our youth
+              moments</small></button>
+        </div>
+      </section>
+
+      <section class="page" id="community">
+        <div class="page-intro">
+          <p class="eyebrow">THE YOUTH FAMILY</p>
+          <h1>Community <span>board</span></h1>
+          <p>What's on your heart? Share a thought, celebrate a win or encourage someone.</p>
+        </div>
+        <div class="composer card">
+          <div class="composer-head">
+            <div class="avatar">Y</div>
+            <div><b>Share with the family</b><small>Your words can encourage someone today.</small></div>
+          </div>
+          <textarea id="postText" maxlength="500" placeholder="Write something uplifting..."></textarea>
+          <div class="composer-bottom"><span id="charCount">0/500</span><button class="primary-btn"
+              id="publishPost">Post to community ↑</button></div>
+        </div>
+        <div class="filter-row"><span>Recent conversations</span><span class="live-pill">● COMMUNITY</span></div>
+        <div id="feed" class="feed"></div>
+      </section>
+
+      <section class="page" id="prayer">
+        <div class="page-intro">
+          <p class="eyebrow">YOU ARE NOT ALONE</p>
+          <h1>Prayer <span>wall</span></h1>
+          <p>Share a prayer request or stand with someone in prayer. Let's carry each other in love.</p>
+        </div>
+        <div class="prayer-callout"><span>🙏</span>
+          <div><b>“Pray for one another.”</b><small>James 5:16</small></div>
+        </div>
+        <div class="card prayer-form">
+          <label for="prayerText">What would you like us to pray about?</label>
+          <textarea id="prayerText" maxlength="350"
+            placeholder="You can share as much or as little as you feel comfortable..."></textarea>
+          <label class="check-label"><input type="checkbox" id="anonymousPrayer"> Share anonymously</label>
+          <button class="primary-btn full-btn" id="submitPrayer">Share prayer request</button>
+          <small class="privacy-note">Please avoid sharing private information about yourself or others.</small>
+        </div>
+        <div class="filter-row"><span>Let's pray together</span><span class="live-pill">♥ SUPPORT</span></div>
+        <div id="prayerList" class="feed"></div>
+      </section>
+
+      <section class="page" id="events">
+        <div class="page-intro">
+          <p class="eyebrow">MAKE ROOM FOR COMMUNITY</p>
+          <h1>Youth <span>events</span></h1>
+          <p>Stay in the loop and make plans to be part of what God is doing among us.</p>
+        </div>
+        <div class="event-card-large">
+          <div class="event-banner"><span>WEEKLY GATHERING</span>
+            <div>✦</div>
+          </div>
+          <div class="event-details"><span class="tag">REGULAR FELLOWSHIP</span>
+            <h2>Youth Fellowship</h2>
+            <p>Worship, the Word, conversations and genuine fellowship. Everyone is welcome.</p>
+            <div class="event-meta"><span>📍 Third Day Chapel</span><span>🗓 Every week</span></div><button
+              class="primary-btn full-btn rsvp" data-event="Youth Fellowship">I'm interested</button>
+          </div>
+        </div>
+        <div class="event-card-large">
+          <div class="event-banner banner-two"><span>GROW IN THE WORD</span>
+            <div>✝</div>
+          </div>
+          <div class="event-details"><span class="tag">YOUTH COMMUNITY</span>
+            <h2>Bible study & discussion</h2>
+            <p>A space to ask questions, learn scripture and encourage one another in our walk with Christ.</p>
+            <div class="event-meta"><span>📍 Confirm with youth leaders</span><span>🗓 Details to be announced</span>
+            </div><button class="outline-btn full-btn rsvp" data-event="Bible study & discussion">Keep me
+              updated</button>
+          </div>
+        </div>
+        <p class="privacy-note centered">Event dates and venue details should be confirmed by TDC youth leaders.</p>
+      </section>
+
+      <section class="page" id="gallery">
+        <div class="page-intro">
+          <p class="eyebrow">LIFE AT TDC</p>
+          <h1>Our <span>memories</span></h1>
+          <p>Worship, friendship, laughter and moments that bring us closer.</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/youth-1.jpg" alt="Youth worship team">
+          <img src="assets/youth-2.jpg" alt="Youth ministering">
+          <img src="assets/youth-3.jpg" alt="Youth fellowship meeting">
+          <img src="assets/youth-4.jpg" alt="TDC youth group outdoors">
+          <img src="assets/youth-5.jpg" alt="Youth friends together">
+          <img src="assets/youth-6.jpg" alt="Youth group gathering">
+        </div>
+      </section>
+
+      <section class="page" id="profile">
+        <div class="page-intro">
+          <p class="eyebrow">YOUR SPACE</p>
+          <h1>Your <span>profile</span></h1>
+          <p>Let the youth family know what to call you.</p>
+        </div>
+        <div class="card profile-card">
+          <div class="profile-avatar" id="profileAvatar">Y</div><label for="displayName">Your name</label><input
+            id="displayName" type="text" maxlength="35" placeholder="Enter your name"><label for="aboutMe">A little
+            about you (optional)</label><textarea id="aboutMe" maxlength="120"
+            placeholder="What do you enjoy?"></textarea><button class="primary-btn full-btn" id="saveProfile">Save
+            profile</button>
+          <p class="privacy-note">This demo saves your profile on this device only.</p>
+        </div>
+        <div class="card guidelines">
+          <h3>Community guidelines</h3>
+          <ul>
+            <li>Speak with kindness and respect.</li>
+            <li>Encourage others; avoid gossip and insults.</li>
+            <li>Keep personal information private.</li>
+            <li>Share content that builds up the community.</li>
+            <li>Contact a youth leader if you have a concern.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-nav="home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-nav="community"><span>☷</span><small>Community</small></button>
+      <button class="nav-item" data-nav="prayer"><span>♡</span><small>Prayer</small></button>
+      <button class="nav-item" data-nav="events"><span>▦</span><small>Events</small></button>
+      <button class="nav-item" data-nav="profile"><span>◉</span><small>Profile</small></button>
+    </nav>
+    <div class="toast" id="toast" role="status"></div>
+    <footer><span class="brand-mark tiny">T</span><b>THIRD DAY CHAPEL YOUTH</b><small>Rooted in Christ. Growing
+        together.</small></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+
+</html>
