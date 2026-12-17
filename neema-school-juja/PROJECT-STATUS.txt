@@ -1,0 +1,5 @@
+Neema School Juja website project
+Stack: React 18 + Vite + React Router + Lucide React
+Pages: Home, About, Academics, Activities, School Life, Admissions, Contact
+Forms: WhatsApp handoff with prefilled messages (not database-backed)
+Important: replace all illustrative images and verify school contact/social details before launch.
